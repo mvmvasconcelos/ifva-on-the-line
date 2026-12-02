@@ -1767,7 +1767,20 @@
       "cause_provisional": "unknown",
       "cause_final": "interno_misto",
       "sample_count": 7
+    },
+    {
+      "id": "2026-12-02T17:21:31.705927Z-2026-12-02T18:08:04.471886Z-closed",
+      "timestamp": "2026-12-02T17:21:31.705927Z",
+      "started_at": "2026-12-02T17:21:31.705927Z",
+      "detected_at": "2026-12-02T18:08:04.471886Z",
+      "ended_at": "2026-12-02T18:08:04.471886Z",
+      "state": "closed",
+      "type": "offline_detected",
+      "duration_minutes": 46.5,
+      "cause_provisional": "unknown",
+      "cause_final": "interno_servidor",
+      "sample_count": 1
     }
   ],
-  "updated_at": "2026-12-02T17:21:31.705927Z"
+  "updated_at": "2026-12-02T18:08:04.471886Z"
 }
