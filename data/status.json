@@ -1271,5 +1271,6 @@
     "last_seq": 56880,
     "last_delivery_error": null
   },
-  "status_detail": "online"
+  "status_detail": "online",
+  "watchdog_pending_since": "2026-12-03T10:38:38.202088Z"
 }
