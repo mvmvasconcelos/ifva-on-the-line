@@ -1,8 +1,17 @@
 {
   "status": "online",
-  "last_seen": "2026-12-07T19:12:10.759016Z",
+  "last_seen": "2026-12-07T19:45:00.893373Z",
   "last_failure": null,
   "history": [
+    {
+      "timestamp": "2026-12-07T19:12:10.759016Z",
+      "type": "offline_detected",
+      "duration_minutes": 32.8,
+      "cause_provisional": "unknown",
+      "cause_final": "interno_servidor",
+      "state": "closed",
+      "sample_count": 1
+    },
     {
       "timestamp": "2026-12-03T04:34:21.418483Z",
       "type": "offline_detected",
@@ -1265,19 +1274,19 @@
     "cause_provisional": "unknown",
     "cause_confidence": "low",
     "last_probe": {
-      "timestamp": "2026-12-07T19:11:53Z",
+      "timestamp": "2026-12-07T19:32:23Z",
       "gateway_ok": true,
       "internet_ok": true,
       "dns_ok": true,
       "active_uplink": "lan",
       "github_api_ok": true,
       "pending_count": 1,
-      "seq": 58184
+      "seq": 58188
     },
     "pending_count": 1,
     "batch_count": 1,
-    "missed_batches": 0,
-    "last_seq": 58184,
+    "missed_batches": 3,
+    "last_seq": 58188,
     "last_delivery_error": null
   },
   "status_detail": "online"
