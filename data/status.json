@@ -1,6 +1,6 @@
 {
   "status": "online",
-  "last_seen": "2026-12-30T20:10:45.700995Z",
+  "last_seen": "2026-12-30T20:15:51.243821Z",
   "last_failure": null,
   "history": [
     {
@@ -1283,19 +1283,19 @@
     "cause_provisional": "unknown",
     "cause_confidence": "low",
     "last_probe": {
-      "timestamp": "2026-12-30T20:10:31Z",
+      "timestamp": "2026-12-30T20:15:37Z",
       "gateway_ok": true,
       "internet_ok": true,
       "dns_ok": true,
       "active_uplink": "lan",
       "github_api_ok": true,
       "pending_count": 1,
-      "seq": 64688
+      "seq": 64689
     },
     "pending_count": 1,
     "batch_count": 1,
     "missed_batches": 0,
-    "last_seq": 64688,
+    "last_seq": 64689,
     "last_delivery_error": null
   },
   "status_detail": "online"
