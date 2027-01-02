@@ -1819,7 +1819,20 @@
       "cause_provisional": "unknown",
       "cause_final": "interno_firewall",
       "sample_count": 16
+    },
+    {
+      "id": "2027-01-02T08:34:50.600169Z-2027-01-02T09:05:20.269396Z-closed",
+      "timestamp": "2027-01-02T08:34:50.600169Z",
+      "started_at": "2027-01-02T08:34:50.600169Z",
+      "detected_at": "2027-01-02T09:05:20.269396Z",
+      "ended_at": "2027-01-02T09:05:20.269396Z",
+      "state": "closed",
+      "type": "offline_detected",
+      "duration_minutes": 30.5,
+      "cause_provisional": "unknown",
+      "cause_final": "externo",
+      "sample_count": 6
     }
   ],
-  "updated_at": "2027-01-02T08:34:50.600169Z"
+  "updated_at": "2027-01-02T09:05:20.269396Z"
 }
